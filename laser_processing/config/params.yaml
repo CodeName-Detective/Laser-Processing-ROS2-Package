@@ -1,0 +1,6 @@
+Crop_Lidar:
+  ros__parameters:
+    crop_angle_min : 1.5078 #Minimum angle to crop the scan
+    crop_angle_max : 4.712325 #Maximum angle to crop the scan
+    crop_distance_min : 0.11999 #Minimum distance to crop the scan
+    crop_distance_max : 3.5
